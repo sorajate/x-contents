@@ -74,7 +74,7 @@ Preserve the source audio. After capturing and validating the final `agy` result
 
 ## Run headlessly
 
-Prefer `gemini-3.7-flash-high` when it is available in `agy models`. If unavailable, choose the closest signed-in Gemini Flash High option reported by the CLI and disclose the substitution.
+Prefer `gemini-3.8-flash-high` when it is available in `agy models`. If unavailable, choose the closest signed-in Gemini Flash High option reported by the CLI and disclose the substitution.
 
 Use `stream-json` so the tool trajectory is observable. On this Windows setup, headless `view_file` may require `--dangerously-skip-permissions`; combine it with `--sandbox`, an exact in-workspace target, and a prompt that permits only `view_file`:
 
@@ -127,7 +127,7 @@ stream, and state uncertainties rather than inventing details.
 "@
 
 agy -p $agyPrompt `
-  --model gemini-3.7-flash-high `
+  --model gemini-3.8-flash-high `
   --sandbox `
   --dangerously-skip-permissions `
   --output-format stream-json `
